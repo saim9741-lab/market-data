@@ -1,0 +1,2693 @@
+{
+ "generated_at": "2026-12-21T06:30+09:00",
+ "session": "morning",
+ "followup_note": "evening 파일의 followup = 아침 순위·공시 종목들의 당일 종가(stck_prpr)·등락률(prdy_ctrt). 저녁 채점 때 ranking에 없는 종목은 여기서 먼저 찾을 것.",
+ "note": "morning=직전 거래일 장마감 기준 + 밤사이 해외/공시, evening=당일 장마감 기준. 등락률 단위는 %. KIS 필드: prpr=현재가/종가, prdy_ctrt=전일대비율, ntby_qty=순매수수량.",
+ "indices": {
+  "코스피": {
+   "bstp_nmix_prpr": "5150.48",
+   "bstp_nmix_prdy_vrss": "-3.18",
+   "bstp_nmix_prdy_ctrt": "-0.06",
+   "acml_vol": "214355",
+   "acml_tr_pbmn": "15634453",
+   "ascn_issu_cnt": "389",
+   "down_issu_cnt": "468",
+   "stnr_issu_cnt": "50"
+  },
+  "코스닥": {
+   "bstp_nmix_prpr": "746.92",
+   "bstp_nmix_prdy_vrss": "3.46",
+   "bstp_nmix_prdy_ctrt": "0.47",
+   "acml_vol": "489388",
+   "acml_tr_pbmn": "7686505",
+   "ascn_issu_cnt": "936",
+   "down_issu_cnt": "716",
+   "stnr_issu_cnt": "95"
+  },
+  "코스피200": {
+   "bstp_nmix_prpr": "790.88",
+   "bstp_nmix_prdy_vrss": "0.04",
+   "bstp_nmix_prdy_ctrt": "0.01",
+   "acml_vol": "112865",
+   "acml_tr_pbmn": "14296007",
+   "ascn_issu_cnt": "92",
+   "down_issu_cnt": "102",
+   "stnr_issu_cnt": "6"
+  }
+ },
+ "watch": {
+  "005930": {
+   "name": "삼성전자",
+   "quote": {
+    "stck_prpr": "177800",
+    "prdy_vrss": "-1200",
+    "prdy_ctrt": "-0.67",
+    "acml_vol": "17130754",
+    "acml_tr_pbmn": "3052439448550",
+    "hts_avls": "10394683",
+    "per": "27.09",
+    "pbr": "2.78",
+    "w52_hgpr": "374500",
+    "w52_lwpr": "105700",
+    "frgn_hldn_qty": "2666682498",
+    "hts_frgn_ehrt": "45.61"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "stck_clpr": "178100",
+     "prdy_ctrt": "-0.50",
+     "acml_vol": "19108020"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "stck_clpr": "179000",
+     "prdy_ctrt": "2.87",
+     "acml_vol": "17556721"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "stck_clpr": "174000",
+     "prdy_ctrt": "1.34",
+     "acml_vol": "16392468"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "stck_clpr": "171700",
+     "prdy_ctrt": "-2.17",
+     "acml_vol": "20942419"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "stck_clpr": "175500",
+     "prdy_ctrt": "-0.23",
+     "acml_vol": "15354220"
+    },
+    {
+     "stck_bsop_date": "20261211",
+     "stck_clpr": "175900",
+     "prdy_ctrt": "-5.89",
+     "acml_vol": "15840719"
+    },
+    {
+     "stck_bsop_date": "20261210",
+     "stck_clpr": "186900",
+     "prdy_ctrt": "2.47",
+     "acml_vol": "25155133"
+    },
+    {
+     "stck_bsop_date": "20261209",
+     "stck_clpr": "182400",
+     "prdy_ctrt": "-2.46",
+     "acml_vol": "11748076"
+    },
+    {
+     "stck_bsop_date": "20261208",
+     "stck_clpr": "187000",
+     "prdy_ctrt": "0.81",
+     "acml_vol": "12428867"
+    },
+    {
+     "stck_bsop_date": "20261207",
+     "stck_clpr": "185500",
+     "prdy_ctrt": "-1.75",
+     "acml_vol": "15903784"
+    },
+    {
+     "stck_bsop_date": "20261204",
+     "stck_clpr": "188800",
+     "prdy_ctrt": "-6.07",
+     "acml_vol": "26210588"
+    },
+    {
+     "stck_bsop_date": "20261203",
+     "stck_clpr": "201000",
+     "prdy_ctrt": "2.81",
+     "acml_vol": "14065306"
+    },
+    {
+     "stck_bsop_date": "20261202",
+     "stck_clpr": "195500",
+     "prdy_ctrt": "1.19",
+     "acml_vol": "16838236"
+    },
+    {
+     "stck_bsop_date": "20261201",
+     "stck_clpr": "193200",
+     "prdy_ctrt": "0.78",
+     "acml_vol": "17916945"
+    },
+    {
+     "stck_bsop_date": "20261130",
+     "stck_clpr": "191700",
+     "prdy_ctrt": "7.04",
+     "acml_vol": "24506445"
+    },
+    {
+     "stck_bsop_date": "20261127",
+     "stck_clpr": "179100",
+     "prdy_ctrt": "4.55",
+     "acml_vol": "14441255"
+    },
+    {
+     "stck_bsop_date": "20261126",
+     "stck_clpr": "171300",
+     "prdy_ctrt": "0.35",
+     "acml_vol": "13966982"
+    },
+    {
+     "stck_bsop_date": "20261125",
+     "stck_clpr": "170700",
+     "prdy_ctrt": "-9.87",
+     "acml_vol": "22046619"
+    },
+    {
+     "stck_bsop_date": "20261124",
+     "stck_clpr": "189400",
+     "prdy_ctrt": "6.70",
+     "acml_vol": "17079045"
+    }
+   ],
+   "investor": [
+    {
+     "stck_bsop_date": "20261218",
+     "prsn_ntby_qty": "548596",
+     "frgn_ntby_qty": "-388332",
+     "orgn_ntby_qty": "-315112"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "prsn_ntby_qty": "338497",
+     "frgn_ntby_qty": "-2197073",
+     "orgn_ntby_qty": "1899607"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "prsn_ntby_qty": "548740",
+     "frgn_ntby_qty": "-1239455",
+     "orgn_ntby_qty": "726749"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "prsn_ntby_qty": "3808240",
+     "frgn_ntby_qty": "-4501618",
+     "orgn_ntby_qty": "914730"
+    }
+   ]
+  },
+  "000660": {
+   "name": "SK하이닉스",
+   "quote": {
+    "stck_prpr": "1225000",
+    "prdy_vrss": "1000",
+    "prdy_ctrt": "0.08",
+    "acml_vol": "2985506",
+    "acml_tr_pbmn": "3665290225000",
+    "hts_avls": "8658289",
+    "per": "20.78",
+    "pbr": "7.13",
+    "w52_hgpr": "2987000",
+    "w52_lwpr": "537000",
+    "frgn_hldn_qty": "346792830",
+    "hts_frgn_ehrt": "49.07"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "stck_clpr": "1225000",
+     "prdy_ctrt": "0.08",
+     "acml_vol": "3786235"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "stck_clpr": "1224000",
+     "prdy_ctrt": "4.08",
+     "acml_vol": "2481166"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "stck_clpr": "1176000",
+     "prdy_ctrt": "1.82",
+     "acml_vol": "3627056"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "stck_clpr": "1155000",
+     "prdy_ctrt": "-3.02",
+     "acml_vol": "3342893"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "stck_clpr": "1191000",
+     "prdy_ctrt": "2.23",
+     "acml_vol": "2566726"
+    },
+    {
+     "stck_bsop_date": "20261211",
+     "stck_clpr": "1165000",
+     "prdy_ctrt": "-8.12",
+     "acml_vol": "3025740"
+    },
+    {
+     "stck_bsop_date": "20261210",
+     "stck_clpr": "1268000",
+     "prdy_ctrt": "3.17",
+     "acml_vol": "3310399"
+    },
+    {
+     "stck_bsop_date": "20261209",
+     "stck_clpr": "1229000",
+     "prdy_ctrt": "-3.23",
+     "acml_vol": "2189951"
+    },
+    {
+     "stck_bsop_date": "20261208",
+     "stck_clpr": "1270000",
+     "prdy_ctrt": "2.92",
+     "acml_vol": "3214110"
+    },
+    {
+     "stck_bsop_date": "20261207",
+     "stck_clpr": "1234000",
+     "prdy_ctrt": "-1.52",
+     "acml_vol": "3073966"
+    },
+    {
+     "stck_bsop_date": "20261204",
+     "stck_clpr": "1253000",
+     "prdy_ctrt": "-6.28",
+     "acml_vol": "5719607"
+    },
+    {
+     "stck_bsop_date": "20261203",
+     "stck_clpr": "1337000",
+     "prdy_ctrt": "3.56",
+     "acml_vol": "3551085"
+    },
+    {
+     "stck_bsop_date": "20261202",
+     "stck_clpr": "1291000",
+     "prdy_ctrt": "2.46",
+     "acml_vol": "3753826"
+    },
+    {
+     "stck_bsop_date": "20261201",
+     "stck_clpr": "1260000",
+     "prdy_ctrt": "1.86",
+     "acml_vol": "5099314"
+    },
+    {
+     "stck_bsop_date": "20261130",
+     "stck_clpr": "1237000",
+     "prdy_ctrt": "11.44",
+     "acml_vol": "7200230"
+    },
+    {
+     "stck_bsop_date": "20261127",
+     "stck_clpr": "1110000",
+     "prdy_ctrt": "5.41",
+     "acml_vol": "3034278"
+    },
+    {
+     "stck_bsop_date": "20261126",
+     "stck_clpr": "1053000",
+     "prdy_ctrt": "2.23",
+     "acml_vol": "3529393"
+    },
+    {
+     "stck_bsop_date": "20261125",
+     "stck_clpr": "1030000",
+     "prdy_ctrt": "-11.05",
+     "acml_vol": "3862104"
+    },
+    {
+     "stck_bsop_date": "20261124",
+     "stck_clpr": "1158000",
+     "prdy_ctrt": "6.73",
+     "acml_vol": "3611127"
+    }
+   ],
+   "investor": [
+    {
+     "stck_bsop_date": "20261218",
+     "prsn_ntby_qty": "-129418",
+     "frgn_ntby_qty": "28538",
+     "orgn_ntby_qty": "114557"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "prsn_ntby_qty": "-236086",
+     "frgn_ntby_qty": "41189",
+     "orgn_ntby_qty": "207223"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "prsn_ntby_qty": "-319234",
+     "frgn_ntby_qty": "-297162",
+     "orgn_ntby_qty": "-137517"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "prsn_ntby_qty": "219491",
+     "frgn_ntby_qty": "-738994",
+     "orgn_ntby_qty": "-186972"
+    }
+   ]
+  },
+  "005380": {
+   "name": "현대차",
+   "quote": {
+    "stck_prpr": "273500",
+    "prdy_vrss": "8500",
+    "prdy_ctrt": "3.21",
+    "acml_vol": "632440",
+    "acml_tr_pbmn": "172714370250",
+    "hts_avls": "556481",
+    "per": "7.74",
+    "pbr": "0.62",
+    "w52_hgpr": "783000",
+    "w52_lwpr": "240500",
+    "frgn_hldn_qty": "47989227",
+    "hts_frgn_ehrt": "23.59"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "stck_clpr": "272500",
+     "prdy_ctrt": "2.83",
+     "acml_vol": "649515"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "stck_clpr": "265000",
+     "prdy_ctrt": "-0.38",
+     "acml_vol": "347696"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "stck_clpr": "266000",
+     "prdy_ctrt": "-1.12",
+     "acml_vol": "365655"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "stck_clpr": "269000",
+     "prdy_ctrt": "-0.74",
+     "acml_vol": "422088"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "stck_clpr": "271000",
+     "prdy_ctrt": "-0.18",
+     "acml_vol": "300534"
+    },
+    {
+     "stck_bsop_date": "20261211",
+     "stck_clpr": "271500",
+     "prdy_ctrt": "-2.34",
+     "acml_vol": "606684"
+    },
+    {
+     "stck_bsop_date": "20261210",
+     "stck_clpr": "278000",
+     "prdy_ctrt": "1.28",
+     "acml_vol": "525176"
+    },
+    {
+     "stck_bsop_date": "20261209",
+     "stck_clpr": "274500",
+     "prdy_ctrt": "1.48",
+     "acml_vol": "574879"
+    },
+    {
+     "stck_bsop_date": "20261208",
+     "stck_clpr": "270500",
+     "prdy_ctrt": "0.93",
+     "acml_vol": "308802"
+    },
+    {
+     "stck_bsop_date": "20261207",
+     "stck_clpr": "268000",
+     "prdy_ctrt": "-0.56",
+     "acml_vol": "265067"
+    },
+    {
+     "stck_bsop_date": "20261204",
+     "stck_clpr": "269500",
+     "prdy_ctrt": "-3.75",
+     "acml_vol": "853814"
+    },
+    {
+     "stck_bsop_date": "20261203",
+     "stck_clpr": "280000",
+     "prdy_ctrt": "2.38",
+     "acml_vol": "463994"
+    },
+    {
+     "stck_bsop_date": "20261202",
+     "stck_clpr": "273500",
+     "prdy_ctrt": "-2.32",
+     "acml_vol": "577083"
+    },
+    {
+     "stck_bsop_date": "20261201",
+     "stck_clpr": "280000",
+     "prdy_ctrt": "-0.71",
+     "acml_vol": "492724"
+    },
+    {
+     "stck_bsop_date": "20261130",
+     "stck_clpr": "282000",
+     "prdy_ctrt": "4.83",
+     "acml_vol": "731904"
+    },
+    {
+     "stck_bsop_date": "20261127",
+     "stck_clpr": "269000",
+     "prdy_ctrt": "3.86",
+     "acml_vol": "387943"
+    },
+    {
+     "stck_bsop_date": "20261126",
+     "stck_clpr": "259000",
+     "prdy_ctrt": "-3.90",
+     "acml_vol": "369341"
+    },
+    {
+     "stck_bsop_date": "20261125",
+     "stck_clpr": "269500",
+     "prdy_ctrt": "-2.00",
+     "acml_vol": "412722"
+    },
+    {
+     "stck_bsop_date": "20261124",
+     "stck_clpr": "275000",
+     "prdy_ctrt": "11.11",
+     "acml_vol": "717148"
+    }
+   ],
+   "investor": [
+    {
+     "stck_bsop_date": "20261218",
+     "prsn_ntby_qty": "-106517",
+     "frgn_ntby_qty": "36938",
+     "orgn_ntby_qty": "73582"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "prsn_ntby_qty": "59918",
+     "frgn_ntby_qty": "8687",
+     "orgn_ntby_qty": "-67827"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "prsn_ntby_qty": "29789",
+     "frgn_ntby_qty": "15147",
+     "orgn_ntby_qty": "-46029"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "prsn_ntby_qty": "11112",
+     "frgn_ntby_qty": "-49155",
+     "orgn_ntby_qty": "37504"
+    }
+   ]
+  },
+  "360750": {
+   "name": "TIGER 미국S&P500",
+   "quote": {
+    "stck_prpr": "23790",
+    "prdy_vrss": "360",
+    "prdy_ctrt": "1.54",
+    "acml_vol": "32332583",
+    "acml_tr_pbmn": "771201558618",
+    "hts_avls": "205403",
+    "per": "0.00",
+    "pbr": "0.00",
+    "w52_hgpr": "29000",
+    "w52_lwpr": "22915",
+    "frgn_hldn_qty": "251842",
+    "hts_frgn_ehrt": "0.03"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "stck_clpr": "23790",
+     "prdy_ctrt": "1.54",
+     "acml_vol": "32332583"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "stck_clpr": "23430",
+     "prdy_ctrt": "0.90",
+     "acml_vol": "24147894"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "stck_clpr": "23220",
+     "prdy_ctrt": "-1.02",
+     "acml_vol": "31670136"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "stck_clpr": "23460",
+     "prdy_ctrt": "0.69",
+     "acml_vol": "33699362"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "stck_clpr": "23300",
+     "prdy_ctrt": "0.89",
+     "acml_vol": "20915148"
+    },
+    {
+     "stck_bsop_date": "20261211",
+     "stck_clpr": "23095",
+     "prdy_ctrt": "-2.26",
+     "acml_vol": "21069617"
+    },
+    {
+     "stck_bsop_date": "20261210",
+     "stck_clpr": "23630",
+     "prdy_ctrt": "0.17",
+     "acml_vol": "21233827"
+    },
+    {
+     "stck_bsop_date": "20261209",
+     "stck_clpr": "23590",
+     "prdy_ctrt": "-0.63",
+     "acml_vol": "20276319"
+    },
+    {
+     "stck_bsop_date": "20261208",
+     "stck_clpr": "23740",
+     "prdy_ctrt": "0.17",
+     "acml_vol": "17749274"
+    },
+    {
+     "stck_bsop_date": "20261207",
+     "stck_clpr": "23700",
+     "prdy_ctrt": "-1.21",
+     "acml_vol": "24176287"
+    },
+    {
+     "stck_bsop_date": "20261204",
+     "stck_clpr": "23990",
+     "prdy_ctrt": "-1.03",
+     "acml_vol": "32920252"
+    },
+    {
+     "stck_bsop_date": "20261203",
+     "stck_clpr": "24240",
+     "prdy_ctrt": "-0.12",
+     "acml_vol": "24987464"
+    },
+    {
+     "stck_bsop_date": "20261202",
+     "stck_clpr": "24270",
+     "prdy_ctrt": "0.58",
+     "acml_vol": "23390284"
+    },
+    {
+     "stck_bsop_date": "20261201",
+     "stck_clpr": "24130",
+     "prdy_ctrt": "-0.23",
+     "acml_vol": "29541286"
+    },
+    {
+     "stck_bsop_date": "20261130",
+     "stck_clpr": "24185",
+     "prdy_ctrt": "-0.33",
+     "acml_vol": "22678310"
+    },
+    {
+     "stck_bsop_date": "20261127",
+     "stck_clpr": "24265",
+     "prdy_ctrt": "1.06",
+     "acml_vol": "23665746"
+    },
+    {
+     "stck_bsop_date": "20261126",
+     "stck_clpr": "24010",
+     "prdy_ctrt": "0.86",
+     "acml_vol": "18061030"
+    },
+    {
+     "stck_bsop_date": "20261125",
+     "stck_clpr": "23805",
+     "prdy_ctrt": "-1.39",
+     "acml_vol": "35247487"
+    },
+    {
+     "stck_bsop_date": "20261124",
+     "stck_clpr": "24140",
+     "prdy_ctrt": "2.35",
+     "acml_vol": "30312132"
+    }
+   ],
+   "investor": [
+    {
+     "stck_bsop_date": "20261218",
+     "prsn_ntby_qty": "352209",
+     "frgn_ntby_qty": "79193",
+     "orgn_ntby_qty": "-401499"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "prsn_ntby_qty": "383356",
+     "frgn_ntby_qty": "-229731",
+     "orgn_ntby_qty": "-154456"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "prsn_ntby_qty": "647007",
+     "frgn_ntby_qty": "-148475",
+     "orgn_ntby_qty": "-446270"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "prsn_ntby_qty": "371675",
+     "frgn_ntby_qty": "-33216",
+     "orgn_ntby_qty": "-320501"
+    }
+   ]
+  }
+ },
+ "ranking": {
+  "up": [
+   {
+    "stck_shrn_iscd": "0012G0",
+    "hts_kor_isnm": "다비오",
+    "stck_prpr": "28300",
+    "prdy_ctrt": "183.00",
+    "acml_vol": "66288629"
+   },
+   {
+    "stck_shrn_iscd": "498150",
+    "hts_kor_isnm": "엠비디",
+    "stck_prpr": "4745",
+    "prdy_ctrt": "30.00",
+    "acml_vol": "1988142"
+   },
+   {
+    "stck_shrn_iscd": "0015S0",
+    "hts_kor_isnm": "페스카로",
+    "stck_prpr": "10550",
+    "prdy_ctrt": "29.93",
+    "acml_vol": "4812374"
+   },
+   {
+    "stck_shrn_iscd": "371950",
+    "hts_kor_isnm": "풍원정밀",
+    "stck_prpr": "3910",
+    "prdy_ctrt": "29.90",
+    "acml_vol": "988877"
+   },
+   {
+    "stck_shrn_iscd": "021045",
+    "hts_kor_isnm": "대호특수강우",
+    "stck_prpr": "4390",
+    "prdy_ctrt": "29.88",
+    "acml_vol": "106185"
+   },
+   {
+    "stck_shrn_iscd": "461030",
+    "hts_kor_isnm": "아이엠비디엑스",
+    "stck_prpr": "2740",
+    "prdy_ctrt": "29.86",
+    "acml_vol": "466879"
+   },
+   {
+    "stck_shrn_iscd": "032190",
+    "hts_kor_isnm": "다우데이타",
+    "stck_prpr": "24750",
+    "prdy_ctrt": "29.85",
+    "acml_vol": "3039622"
+   },
+   {
+    "stck_shrn_iscd": "046120",
+    "hts_kor_isnm": "오르비텍",
+    "stck_prpr": "4750",
+    "prdy_ctrt": "28.73",
+    "acml_vol": "4465517"
+   },
+   {
+    "stck_shrn_iscd": "115440",
+    "hts_kor_isnm": "우리넷",
+    "stck_prpr": "14430",
+    "prdy_ctrt": "27.02",
+    "acml_vol": "7455338"
+   },
+   {
+    "stck_shrn_iscd": "056360",
+    "hts_kor_isnm": "코위버",
+    "stck_prpr": "9120",
+    "prdy_ctrt": "22.58",
+    "acml_vol": "3349084"
+   },
+   {
+    "stck_shrn_iscd": "029460",
+    "hts_kor_isnm": "케이씨",
+    "stck_prpr": "71300",
+    "prdy_ctrt": "22.09",
+    "acml_vol": "32467"
+   },
+   {
+    "stck_shrn_iscd": "000157",
+    "hts_kor_isnm": "두산2우B",
+    "stck_prpr": "213500",
+    "prdy_ctrt": "21.31",
+    "acml_vol": "13504"
+   },
+   {
+    "stck_shrn_iscd": "009240",
+    "hts_kor_isnm": "한샘",
+    "stck_prpr": "34500",
+    "prdy_ctrt": "20.84",
+    "acml_vol": "241643"
+   },
+   {
+    "stck_shrn_iscd": "348150",
+    "hts_kor_isnm": "고바이오랩",
+    "stck_prpr": "3670",
+    "prdy_ctrt": "19.74",
+    "acml_vol": "12339"
+   },
+   {
+    "stck_shrn_iscd": "062970",
+    "hts_kor_isnm": "한국첨단소재",
+    "stck_prpr": "2745",
+    "prdy_ctrt": "17.31",
+    "acml_vol": "16341807"
+   },
+   {
+    "stck_shrn_iscd": "012210",
+    "hts_kor_isnm": "삼미금속",
+    "stck_prpr": "8490",
+    "prdy_ctrt": "17.10",
+    "acml_vol": "6937383"
+   },
+   {
+    "stck_shrn_iscd": "464280",
+    "hts_kor_isnm": "티디에스팜",
+    "stck_prpr": "5220",
+    "prdy_ctrt": "16.78",
+    "acml_vol": "99643"
+   },
+   {
+    "stck_shrn_iscd": "493410",
+    "hts_kor_isnm": "넥스아이",
+    "stck_prpr": "5530",
+    "prdy_ctrt": "15.69",
+    "acml_vol": "13263828"
+   },
+   {
+    "stck_shrn_iscd": "389030",
+    "hts_kor_isnm": "지니너스",
+    "stck_prpr": "2150",
+    "prdy_ctrt": "15.65",
+    "acml_vol": "1982818"
+   },
+   {
+    "stck_shrn_iscd": "051780",
+    "hts_kor_isnm": "큐로홀딩스",
+    "stck_prpr": "2655",
+    "prdy_ctrt": "15.43",
+    "acml_vol": "218286"
+   },
+   {
+    "stck_shrn_iscd": "053290",
+    "hts_kor_isnm": "NE능률",
+    "stck_prpr": "1647",
+    "prdy_ctrt": "14.45",
+    "acml_vol": "641"
+   },
+   {
+    "stck_shrn_iscd": "052460",
+    "hts_kor_isnm": "아이크래프트",
+    "stck_prpr": "10160",
+    "prdy_ctrt": "13.90",
+    "acml_vol": "765925"
+   },
+   {
+    "stck_shrn_iscd": "297890",
+    "hts_kor_isnm": "HB솔루션",
+    "stck_prpr": "1711",
+    "prdy_ctrt": "13.69",
+    "acml_vol": "2414471"
+   },
+   {
+    "stck_shrn_iscd": "456160",
+    "hts_kor_isnm": "지투지바이오",
+    "stck_prpr": "59900",
+    "prdy_ctrt": "13.66",
+    "acml_vol": "730021"
+   },
+   {
+    "stck_shrn_iscd": "397030",
+    "hts_kor_isnm": "에이프릴바이오",
+    "stck_prpr": "18690",
+    "prdy_ctrt": "13.62",
+    "acml_vol": "772846"
+   },
+   {
+    "stck_shrn_iscd": "471800",
+    "hts_kor_isnm": "에이엘로봇",
+    "stck_prpr": "25000",
+    "prdy_ctrt": "13.38",
+    "acml_vol": "3816291"
+   },
+   {
+    "stck_shrn_iscd": "238090",
+    "hts_kor_isnm": "앤디포스",
+    "stck_prpr": "1210",
+    "prdy_ctrt": "13.30",
+    "acml_vol": "4866"
+   },
+   {
+    "stck_shrn_iscd": "384470",
+    "hts_kor_isnm": "코어라인소프트",
+    "stck_prpr": "2330",
+    "prdy_ctrt": "12.83",
+    "acml_vol": "749290"
+   },
+   {
+    "stck_shrn_iscd": "338220",
+    "hts_kor_isnm": "뷰노",
+    "stck_prpr": "7980",
+    "prdy_ctrt": "12.71",
+    "acml_vol": "750923"
+   },
+   {
+    "stck_shrn_iscd": "087010",
+    "hts_kor_isnm": "펩트론",
+    "stck_prpr": "88000",
+    "prdy_ctrt": "12.24",
+    "acml_vol": "301128"
+   }
+  ],
+  "down": [
+   {
+    "stck_shrn_iscd": "308170",
+    "hts_kor_isnm": "씨티알모빌리티",
+    "stck_prpr": "2415",
+    "prdy_ctrt": "-17.29",
+    "acml_vol": "242102"
+   },
+   {
+    "stck_shrn_iscd": "020400",
+    "hts_kor_isnm": "대동금속",
+    "stck_prpr": "1696",
+    "prdy_ctrt": "-16.25",
+    "acml_vol": "312417"
+   },
+   {
+    "stck_shrn_iscd": "179530",
+    "hts_kor_isnm": "애드바이오텍",
+    "stck_prpr": "854",
+    "prdy_ctrt": "-14.77",
+    "acml_vol": "617637"
+   },
+   {
+    "stck_shrn_iscd": "008830",
+    "hts_kor_isnm": "대동기어",
+    "stck_prpr": "3150",
+    "prdy_ctrt": "-14.05",
+    "acml_vol": "2323917"
+   },
+   {
+    "stck_shrn_iscd": "041460",
+    "hts_kor_isnm": "한국전자인증",
+    "stck_prpr": "5460",
+    "prdy_ctrt": "-11.65",
+    "acml_vol": "5031732"
+   },
+   {
+    "stck_shrn_iscd": "Q500102",
+    "hts_kor_isnm": "신한 블룸버그 2X 천연가스 선물 ETN B",
+    "stck_prpr": "12725",
+    "prdy_ctrt": "-11.42",
+    "acml_vol": "26059"
+   },
+   {
+    "stck_shrn_iscd": "Q580086",
+    "hts_kor_isnm": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
+    "stck_prpr": "12730",
+    "prdy_ctrt": "-11.38",
+    "acml_vol": "12478"
+   },
+   {
+    "stck_shrn_iscd": "Q570120",
+    "hts_kor_isnm": "한투 레버리지천연가스선물 ETN C",
+    "stck_prpr": "12765",
+    "prdy_ctrt": "-11.35",
+    "acml_vol": "132207"
+   },
+   {
+    "stck_shrn_iscd": "Q550099",
+    "hts_kor_isnm": "N2 레버리지 천연가스 선물 ETN",
+    "stck_prpr": "7830",
+    "prdy_ctrt": "-11.33",
+    "acml_vol": "2433"
+   },
+   {
+    "stck_shrn_iscd": "Q530145",
+    "hts_kor_isnm": "삼성 레버리지 천연가스 선물 ETN D",
+    "stck_prpr": "10115",
+    "prdy_ctrt": "-11.27",
+    "acml_vol": "294847"
+   },
+   {
+    "stck_shrn_iscd": "Q610095",
+    "hts_kor_isnm": "메리츠 레버리지 천연가스 선물 ETN(H)",
+    "stck_prpr": "7430",
+    "prdy_ctrt": "-10.96",
+    "acml_vol": "334480"
+   },
+   {
+    "stck_shrn_iscd": "Q700031",
+    "hts_kor_isnm": "하나 레버리지 천연가스 선물 ETN(H)",
+    "stck_prpr": "7415",
+    "prdy_ctrt": "-10.77",
+    "acml_vol": "16139"
+   },
+   {
+    "stck_shrn_iscd": "310200",
+    "hts_kor_isnm": "애니플러스",
+    "stck_prpr": "2610",
+    "prdy_ctrt": "-9.84",
+    "acml_vol": "1781521"
+   },
+   {
+    "stck_shrn_iscd": "026910",
+    "hts_kor_isnm": "광진실업",
+    "stck_prpr": "1070",
+    "prdy_ctrt": "-9.48",
+    "acml_vol": "309520"
+   },
+   {
+    "stck_shrn_iscd": "257370",
+    "hts_kor_isnm": "피엔티엠에스",
+    "stck_prpr": "1532",
+    "prdy_ctrt": "-9.08",
+    "acml_vol": "110764"
+   },
+   {
+    "stck_shrn_iscd": "131400",
+    "hts_kor_isnm": "이브이첨단소재",
+    "stck_prpr": "6580",
+    "prdy_ctrt": "-8.99",
+    "acml_vol": "194808"
+   },
+   {
+    "stck_shrn_iscd": "092870",
+    "hts_kor_isnm": "엑시콘",
+    "stck_prpr": "64900",
+    "prdy_ctrt": "-8.85",
+    "acml_vol": "429740"
+   },
+   {
+    "stck_shrn_iscd": "016800",
+    "hts_kor_isnm": "퍼시스",
+    "stck_prpr": "26450",
+    "prdy_ctrt": "-8.79",
+    "acml_vol": "3153"
+   },
+   {
+    "stck_shrn_iscd": "070300",
+    "hts_kor_isnm": "퀀텀레일",
+    "stck_prpr": "272",
+    "prdy_ctrt": "-8.72",
+    "acml_vol": "2432739"
+   },
+   {
+    "stck_shrn_iscd": "0161M0",
+    "hts_kor_isnm": "네오사피엔스",
+    "stck_prpr": "5870",
+    "prdy_ctrt": "-8.71",
+    "acml_vol": "553733"
+   },
+   {
+    "stck_shrn_iscd": "Q520076",
+    "hts_kor_isnm": "미래에셋 1.5X 천연가스 선물 ETN",
+    "stck_prpr": "5190",
+    "prdy_ctrt": "-8.63",
+    "acml_vol": "4192"
+   },
+   {
+    "stck_shrn_iscd": "271830",
+    "hts_kor_isnm": "팸텍",
+    "stck_prpr": "913",
+    "prdy_ctrt": "-8.61",
+    "acml_vol": "114917"
+   },
+   {
+    "stck_shrn_iscd": "460470",
+    "hts_kor_isnm": "아이빔테크놀로지",
+    "stck_prpr": "2015",
+    "prdy_ctrt": "-8.41",
+    "acml_vol": "177444"
+   },
+   {
+    "stck_shrn_iscd": "187220",
+    "hts_kor_isnm": "디티앤씨",
+    "stck_prpr": "1828",
+    "prdy_ctrt": "-8.00",
+    "acml_vol": "10317"
+   },
+   {
+    "stck_shrn_iscd": "377030",
+    "hts_kor_isnm": "비트맥스",
+    "stck_prpr": "929",
+    "prdy_ctrt": "-7.93",
+    "acml_vol": "240837"
+   },
+   {
+    "stck_shrn_iscd": "193250",
+    "hts_kor_isnm": "링크드",
+    "stck_prpr": "1510",
+    "prdy_ctrt": "-7.87",
+    "acml_vol": "78247"
+   },
+   {
+    "stck_shrn_iscd": "085620",
+    "hts_kor_isnm": "미래에셋생명",
+    "stck_prpr": "21100",
+    "prdy_ctrt": "-7.86",
+    "acml_vol": "234444"
+   },
+   {
+    "stck_shrn_iscd": "059210",
+    "hts_kor_isnm": "메타바이오메드",
+    "stck_prpr": "4160",
+    "prdy_ctrt": "-7.66",
+    "acml_vol": "1109402"
+   },
+   {
+    "stck_shrn_iscd": "420610",
+    "hts_kor_isnm": "인텔리빅스",
+    "stck_prpr": "11980",
+    "prdy_ctrt": "-7.63",
+    "acml_vol": "813660"
+   },
+   {
+    "stck_shrn_iscd": "Q520085",
+    "hts_kor_isnm": "미래에셋 -2X 미국 AI TOP3 ETN",
+    "stck_prpr": "10895",
+    "prdy_ctrt": "-7.59",
+    "acml_vol": "303"
+   }
+  ]
+ },
+ "overseas": {
+  "S&P500": {
+   "summary": {
+    "ovrs_nmix_prpr": "7301.33",
+    "ovrs_nmix_prdy_vrss": "104.73",
+    "prdy_ctrt": "1.46",
+    "hts_kor_isnm": "S&P500"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "ovrs_nmix_prpr": "7301.33",
+     "ovrs_nmix_oprc": "7199.26",
+     "ovrs_nmix_hgpr": "7317.13",
+     "ovrs_nmix_lwpr": "7181.06"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "ovrs_nmix_prpr": "7196.60",
+     "ovrs_nmix_oprc": "7055.47",
+     "ovrs_nmix_hgpr": "7198.50",
+     "ovrs_nmix_lwpr": "7055.47"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "ovrs_nmix_prpr": "6974.08",
+     "ovrs_nmix_oprc": "6929.51",
+     "ovrs_nmix_hgpr": "6993.77",
+     "ovrs_nmix_lwpr": "6885.91"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "ovrs_nmix_prpr": "6893.46",
+     "ovrs_nmix_oprc": "7019.08",
+     "ovrs_nmix_hgpr": "7025.14",
+     "ovrs_nmix_lwpr": "6893.32"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "ovrs_nmix_prpr": "6984.58",
+     "ovrs_nmix_oprc": "7081.46",
+     "ovrs_nmix_hgpr": "7126.60",
+     "ovrs_nmix_lwpr": "6983.69"
+    }
+   ]
+  },
+  "나스닥종합": {
+   "summary": {
+    "ovrs_nmix_prpr": "24888.18",
+    "ovrs_nmix_prdy_vrss": "468.00",
+    "prdy_ctrt": "1.92",
+    "hts_kor_isnm": "나스닥 종합"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "ovrs_nmix_prpr": "24888.18",
+     "ovrs_nmix_oprc": "24399.77",
+     "ovrs_nmix_hgpr": "24897.03",
+     "ovrs_nmix_lwpr": "24312.74"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "ovrs_nmix_prpr": "24420.18",
+     "ovrs_nmix_oprc": "23881.12",
+     "ovrs_nmix_hgpr": "24424.71",
+     "ovrs_nmix_lwpr": "23860.51"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "ovrs_nmix_prpr": "23448.50",
+     "ovrs_nmix_oprc": "23349.53",
+     "ovrs_nmix_hgpr": "23543.52",
+     "ovrs_nmix_lwpr": "23045.12"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "ovrs_nmix_prpr": "23106.43",
+     "ovrs_nmix_oprc": "23525.23",
+     "ovrs_nmix_hgpr": "23543.52",
+     "ovrs_nmix_lwpr": "23104.20"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "ovrs_nmix_prpr": "23308.75",
+     "ovrs_nmix_oprc": "23623.20",
+     "ovrs_nmix_hgpr": "23914.22",
+     "ovrs_nmix_lwpr": "23305.50"
+    }
+   ]
+  },
+  "다우": {
+   "summary": {
+    "ovrs_nmix_prpr": "49574.63",
+    "ovrs_nmix_prdy_vrss": "600.84",
+    "prdy_ctrt": "1.23",
+    "hts_kor_isnm": "다우존스 산업지수"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "ovrs_nmix_prpr": "49574.63",
+     "ovrs_nmix_oprc": "49158.93",
+     "ovrs_nmix_hgpr": "49850.11",
+     "ovrs_nmix_lwpr": "49019.63"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "ovrs_nmix_prpr": "48973.79",
+     "ovrs_nmix_oprc": "48230.27",
+     "ovrs_nmix_hgpr": "48985.30",
+     "ovrs_nmix_lwpr": "48154.67"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "ovrs_nmix_prpr": "47916.42",
+     "ovrs_nmix_oprc": "47767.64",
+     "ovrs_nmix_hgpr": "48094.78",
+     "ovrs_nmix_lwpr": "47513.97"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "ovrs_nmix_prpr": "47713.51",
+     "ovrs_nmix_oprc": "48584.20",
+     "ovrs_nmix_hgpr": "48714.05",
+     "ovrs_nmix_lwpr": "47706.92"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "ovrs_nmix_prpr": "48499.55",
+     "ovrs_nmix_oprc": "49018.96",
+     "ovrs_nmix_hgpr": "49144.18",
+     "ovrs_nmix_lwpr": "48495.06"
+    }
+   ]
+  },
+  "필라델피아반도체": {
+   "summary": {
+    "ovrs_nmix_prpr": "10194.41",
+    "ovrs_nmix_prdy_vrss": "14.38",
+    "prdy_ctrt": "0.14",
+    "hts_kor_isnm": "필라델피아 반도체지수"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "ovrs_nmix_prpr": "10194.41",
+     "ovrs_nmix_oprc": "9993.87",
+     "ovrs_nmix_hgpr": "10210.64",
+     "ovrs_nmix_lwpr": "9844.50"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "ovrs_nmix_prpr": "10180.03",
+     "ovrs_nmix_oprc": "9756.19",
+     "ovrs_nmix_hgpr": "10197.12",
+     "ovrs_nmix_lwpr": "9747.93"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "ovrs_nmix_prpr": "9369.93",
+     "ovrs_nmix_oprc": "9306.35",
+     "ovrs_nmix_hgpr": "9461.03",
+     "ovrs_nmix_lwpr": "9061.21"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "ovrs_nmix_prpr": "8840.19",
+     "ovrs_nmix_oprc": "9000.14",
+     "ovrs_nmix_hgpr": "9122.51",
+     "ovrs_nmix_lwpr": "8838.30"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "ovrs_nmix_prpr": "8886.08",
+     "ovrs_nmix_oprc": "9163.24",
+     "ovrs_nmix_hgpr": "9385.28",
+     "ovrs_nmix_lwpr": "8883.34"
+    }
+   ]
+  },
+  "원/달러 환율": {
+   "summary": {
+    "ovrs_nmix_prpr": "1343.5000",
+    "ovrs_nmix_prdy_vrss": "1.5000",
+    "prdy_ctrt": "0.11",
+    "hts_kor_isnm": "원/달러(KMB)"
+   },
+   "daily": [
+    {
+     "stck_bsop_date": "20261218",
+     "ovrs_nmix_prpr": "1343.5000",
+     "ovrs_nmix_oprc": "1342.5000",
+     "ovrs_nmix_hgpr": "1349.8000",
+     "ovrs_nmix_lwpr": "1335.6000"
+    },
+    {
+     "stck_bsop_date": "20261217",
+     "ovrs_nmix_prpr": "1342.0000",
+     "ovrs_nmix_oprc": "1357.0000",
+     "ovrs_nmix_hgpr": "1357.0000",
+     "ovrs_nmix_lwpr": "1342.0000"
+    },
+    {
+     "stck_bsop_date": "20261216",
+     "ovrs_nmix_prpr": "1355.0000",
+     "ovrs_nmix_oprc": "1339.9000",
+     "ovrs_nmix_hgpr": "1360.0000",
+     "ovrs_nmix_lwpr": "1339.9000"
+    },
+    {
+     "stck_bsop_date": "20261215",
+     "ovrs_nmix_prpr": "1339.1000",
+     "ovrs_nmix_oprc": "1324.9000",
+     "ovrs_nmix_hgpr": "1345.0000",
+     "ovrs_nmix_lwpr": "1323.3000"
+    },
+    {
+     "stck_bsop_date": "20261214",
+     "ovrs_nmix_prpr": "1324.7000",
+     "ovrs_nmix_oprc": "1328.5000",
+     "ovrs_nmix_hgpr": "1328.5000",
+     "ovrs_nmix_lwpr": "1318.5000"
+    }
+   ]
+  }
+ },
+ "dart": {
+  "range": "20261218~20261221",
+  "total_count": 689,
+  "filtered_count": 161,
+  "filtered": [
+   {
+    "date": "20261218",
+    "corp": "삼성전자",
+    "code": "005930",
+    "market": "Y",
+    "report": "주식등의대량보유상황보고서(일반)",
+    "watch": true,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460"
+   },
+   {
+    "date": "20261218",
+    "corp": "육일씨엔에쓰",
+    "code": "191410",
+    "market": "K",
+    "report": "최대주주변경",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218901016"
+   },
+   {
+    "date": "20261218",
+    "corp": "티와이홀딩스",
+    "code": "363280",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801017"
+   },
+   {
+    "date": "20261218",
+    "corp": "태영건설",
+    "code": "009410",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801015"
+   },
+   {
+    "date": "20261218",
+    "corp": "육일씨엔에쓰",
+    "code": "191410",
+    "market": "K",
+    "report": "[기재정정]최대주주변경을수반하는주식양수도계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900997"
+   },
+   {
+    "date": "20261218",
+    "corp": "젠큐릭스",
+    "code": "229000",
+    "market": "K",
+    "report": "주권매매거래정지기간변경              (개선기간 부여)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218901007"
+   },
+   {
+    "date": "20261218",
+    "corp": "유니온머티리얼",
+    "code": "047400",
+    "market": "Y",
+    "report": "투자유의안내              (관리종목지정 우려 예고)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801010"
+   },
+   {
+    "date": "20261218",
+    "corp": "CJ",
+    "code": "001040",
+    "market": "Y",
+    "report": "투자판단관련주요경영사항(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801008"
+   },
+   {
+    "date": "20261218",
+    "corp": "CJ CGV",
+    "code": "079160",
+    "market": "Y",
+    "report": "투자판단관련주요경영사항",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800972"
+   },
+   {
+    "date": "20261218",
+    "corp": "코퍼스코리아",
+    "code": "322780",
+    "market": "K",
+    "report": "소송등의판결ㆍ결정              (장부등열람허용가처분)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900995"
+   },
+   {
+    "date": "20261218",
+    "corp": "동성제약",
+    "code": "002210",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800996"
+   },
+   {
+    "date": "20261218",
+    "corp": "비케이홀딩스",
+    "code": "050090",
+    "market": "K",
+    "report": "주요사항보고서(전환사채권발행결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000480"
+   },
+   {
+    "date": "20261218",
+    "corp": "동남합성",
+    "code": "023450",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800991"
+   },
+   {
+    "date": "20261218",
+    "corp": "형지글로벌",
+    "code": "308100",
+    "market": "K",
+    "report": "주권매매거래정지기간변경              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900956"
+   },
+   {
+    "date": "20261218",
+    "corp": "형지글로벌",
+    "code": "308100",
+    "market": "K",
+    "report": "주요사항보고서(감자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000459"
+   },
+   {
+    "date": "20261218",
+    "corp": "일양약품",
+    "code": "007570",
+    "market": "Y",
+    "report": "투자판단관련주요경영사항",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800946"
+   },
+   {
+    "date": "20261218",
+    "corp": "에이치브이엠",
+    "code": "295310",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900926"
+   },
+   {
+    "date": "20261218",
+    "corp": "엣지파운드리",
+    "code": "105550",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000486"
+   },
+   {
+    "date": "20261218",
+    "corp": "넥사다이내믹스",
+    "code": "351320",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900953"
+   },
+   {
+    "date": "20261218",
+    "corp": "아이텍",
+    "code": "119830",
+    "market": "K",
+    "report": "주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000469"
+   },
+   {
+    "date": "20261218",
+    "corp": "바이오솔루션",
+    "code": "086820",
+    "market": "K",
+    "report": "투자판단관련주요경영사항(임상시험계획승인신청)              (펠렛형 동종 연골세포치료제(카티로이드)의 미국 제1/2상 임상시험계획 승인 신청)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900938"
+   },
+   {
+    "date": "20261218",
+    "corp": "서한",
+    "code": "011370",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900958"
+   },
+   {
+    "date": "20261218",
+    "corp": "밸로프",
+    "code": "331520",
+    "market": "K",
+    "report": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900937"
+   },
+   {
+    "date": "20261218",
+    "corp": "한세엠케이",
+    "code": "069640",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800939"
+   },
+   {
+    "date": "20261218",
+    "corp": "포스코퓨처엠",
+    "code": "003670",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800916"
+   },
+   {
+    "date": "20261218",
+    "corp": "동원개발",
+    "code": "013120",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900924"
+   },
+   {
+    "date": "20261218",
+    "corp": "계룡건설산업",
+    "code": "013580",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900"
+   },
+   {
+    "date": "20261218",
+    "corp": "데이타솔루션",
+    "code": "263800",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900769"
+   },
+   {
+    "date": "20261218",
+    "corp": "뷰티스킨",
+    "code": "406820",
+    "market": "K",
+    "report": "주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000412"
+   },
+   {
+    "date": "20261218",
+    "corp": "유진로봇",
+    "code": "056080",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900902"
+   },
+   {
+    "date": "20261218",
+    "corp": "푸른로보틱스",
+    "code": "094940",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900843"
+   },
+   {
+    "date": "20261218",
+    "corp": "에이텍모빌리티",
+    "code": "224110",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900870"
+   },
+   {
+    "date": "20261218",
+    "corp": "아미코젠",
+    "code": "092040",
+    "market": "K",
+    "report": "[첨부정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000405"
+   },
+   {
+    "date": "20261218",
+    "corp": "이렘",
+    "code": "009730",
+    "market": "K",
+    "report": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900904"
+   },
+   {
+    "date": "20261218",
+    "corp": "비투엔",
+    "code": "307870",
+    "market": "K",
+    "report": "기타시장안내(관리종목지정우려종목)              (주가 1,000원 미달)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900906"
+   },
+   {
+    "date": "20261218",
+    "corp": "팬스타엔터프라이즈",
+    "code": "054300",
+    "market": "K",
+    "report": "기타시장안내(관리종목지정우려종목)              (주가 1,000원 미달)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900892"
+   },
+   {
+    "date": "20261218",
+    "corp": "비트맥스",
+    "code": "377030",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000399"
+   },
+   {
+    "date": "20261218",
+    "corp": "남광토건",
+    "code": "001260",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800893"
+   },
+   {
+    "date": "20261218",
+    "corp": "풍원정밀",
+    "code": "371950",
+    "market": "K",
+    "report": "주요사항보고서(전환사채권발행결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000436"
+   },
+   {
+    "date": "20261218",
+    "corp": "덴티스",
+    "code": "261200",
+    "market": "K",
+    "report": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900847"
+   },
+   {
+    "date": "20261218",
+    "corp": "카카오페이",
+    "code": "377300",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800891"
+   },
+   {
+    "date": "20261218",
+    "corp": "프리티",
+    "code": "006490",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서(최대주주변경시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800882"
+   },
+   {
+    "date": "20261218",
+    "corp": "한성기업",
+    "code": "003680",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800878"
+   },
+   {
+    "date": "20261218",
+    "corp": "GMI벤처",
+    "code": "019570",
+    "market": "K",
+    "report": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900849"
+   },
+   {
+    "date": "20261218",
+    "corp": "HS효성첨단소재",
+    "code": "298050",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800858"
+   },
+   {
+    "date": "20261218",
+    "corp": "하림지주",
+    "code": "003380",
+    "market": "K",
+    "report": "유상증자결정(자회사의 주요경영사항)              (주주배정증자)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900786"
+   },
+   {
+    "date": "20261218",
+    "corp": "하림지주",
+    "code": "003380",
+    "market": "K",
+    "report": "유상증자결정(자회사의 주요경영사항)              (주주배정증자)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900787"
+   },
+   {
+    "date": "20261218",
+    "corp": "효성",
+    "code": "004800",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800811"
+   },
+   {
+    "date": "20261218",
+    "corp": "영진약품",
+    "code": "003520",
+    "market": "Y",
+    "report": "주요사항보고서(전환사채권발행결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000380"
+   },
+   {
+    "date": "20261218",
+    "corp": "KS인더스트리",
+    "code": "101000",
+    "market": "K",
+    "report": "주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000402"
+   },
+   {
+    "date": "20261218",
+    "corp": "윤성에프앤씨",
+    "code": "372170",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900688"
+   },
+   {
+    "date": "20261218",
+    "corp": "엑사이엔씨",
+    "code": "054940",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900588"
+   },
+   {
+    "date": "20261218",
+    "corp": "와이지-원",
+    "code": "019210",
+    "market": "K",
+    "report": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900590"
+   },
+   {
+    "date": "20261218",
+    "corp": "한울소재과학",
+    "code": "091440",
+    "market": "K",
+    "report": "주요사항보고서(자기전환사채만기전취득결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000315"
+   },
+   {
+    "date": "20261218",
+    "corp": "진시스템",
+    "code": "363250",
+    "market": "K",
+    "report": "합병등종료보고서(합병)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000409"
+   },
+   {
+    "date": "20261218",
+    "corp": "효성중공업",
+    "code": "298040",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800784"
+   },
+   {
+    "date": "20261218",
+    "corp": "에스트래픽",
+    "code": "234300",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900628"
+   },
+   {
+    "date": "20261218",
+    "corp": "서울전자통신",
+    "code": "027040",
+    "market": "K",
+    "report": "기타시장안내(최대주주의의무보유관련)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900681"
+   },
+   {
+    "date": "20261218",
+    "corp": "삼양식품",
+    "code": "003230",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800804"
+   },
+   {
+    "date": "20261218",
+    "corp": "프리티",
+    "code": "006490",
+    "market": "Y",
+    "report": "최대주주변경",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800755"
+   },
+   {
+    "date": "20261218",
+    "corp": "한국자산신탁",
+    "code": "123890",
+    "market": "Y",
+    "report": "[기재정정]소송등의제기ㆍ신청(일정금액이상의청구)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800751"
+   },
+   {
+    "date": "20261218",
+    "corp": "유안타증권",
+    "code": "003470",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800788"
+   },
+   {
+    "date": "20261218",
+    "corp": "서울전자통신",
+    "code": "027040",
+    "market": "K",
+    "report": "증권발행결과(자율공시)              (제3자배정 유상증자)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900667"
+   },
+   {
+    "date": "20261218",
+    "corp": "서울전자통신",
+    "code": "027040",
+    "market": "K",
+    "report": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900711"
+   },
+   {
+    "date": "20261218",
+    "corp": "서울전자통신",
+    "code": "027040",
+    "market": "K",
+    "report": "최대주주변경",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900723"
+   },
+   {
+    "date": "20261218",
+    "corp": "푸드나무",
+    "code": "290720",
+    "market": "K",
+    "report": "조회공시요구(현저한시황변동)에대한답변(미확정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900571"
+   },
+   {
+    "date": "20261218",
+    "corp": "블루산업개발",
+    "code": "006740",
+    "market": "Y",
+    "report": "전환가액ㆍ신주인수권행사가액ㆍ교환가액의조정(안내공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800748"
+   },
+   {
+    "date": "20261218",
+    "corp": "티와이홀딩스",
+    "code": "363280",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800742"
+   },
+   {
+    "date": "20261218",
+    "corp": "미래아이앤지",
+    "code": "007120",
+    "market": "Y",
+    "report": "[기재정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000377"
+   },
+   {
+    "date": "20261218",
+    "corp": "대동기어",
+    "code": "008830",
+    "market": "K",
+    "report": "투자판단관련주요경영사항              (제7회 회사채 80억원, 신한캐피탈 대출50억원, 제5회 회사채 200억원, 제6회 전환사채 100억원 기한이익의 상실)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900728"
+   },
+   {
+    "date": "20261218",
+    "corp": "씨앤지하이테크",
+    "code": "264660",
+    "market": "K",
+    "report": "합병등종료보고서(자산양수도)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000382"
+   },
+   {
+    "date": "20261218",
+    "corp": "매일홀딩스",
+    "code": "005990",
+    "market": "K",
+    "report": "주요사항보고서(자기주식처분결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000347"
+   },
+   {
+    "date": "20261218",
+    "corp": "제테마",
+    "code": "216080",
+    "market": "K",
+    "report": "주요사항보고서(전환사채권발행결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000359"
+   },
+   {
+    "date": "20261218",
+    "corp": "한국항공우주",
+    "code": "047810",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800717"
+   },
+   {
+    "date": "20261218",
+    "corp": "태영건설",
+    "code": "009410",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800709"
+   },
+   {
+    "date": "20261218",
+    "corp": "덴티움",
+    "code": "145720",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800735"
+   },
+   {
+    "date": "20261218",
+    "corp": "프리티",
+    "code": "006490",
+    "market": "Y",
+    "report": "유상증자또는주식관련사채등의발행결과(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800713"
+   },
+   {
+    "date": "20261218",
+    "corp": "현대로템",
+    "code": "064350",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800695"
+   },
+   {
+    "date": "20261218",
+    "corp": "매일홀딩스",
+    "code": "005990",
+    "market": "K",
+    "report": "주요사항보고서(자기주식처분결정)(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900712"
+   },
+   {
+    "date": "20261218",
+    "corp": "KCC건설",
+    "code": "021320",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900653"
+   },
+   {
+    "date": "20261218",
+    "corp": "매일유업",
+    "code": "267980",
+    "market": "K",
+    "report": "주요사항보고서(자기주식처분결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000313"
+   },
+   {
+    "date": "20261218",
+    "corp": "아이오케이이엔엠",
+    "code": "078860",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000293"
+   },
+   {
+    "date": "20261218",
+    "corp": "일진파워",
+    "code": "094820",
+    "market": "K",
+    "report": "[기재정정]소송등의판결ㆍ결정(일정금액이상의청구)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900680"
+   },
+   {
+    "date": "20261218",
+    "corp": "아주스틸",
+    "code": "139990",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800665"
+   },
+   {
+    "date": "20261218",
+    "corp": "한익스프레스",
+    "code": "014130",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800660"
+   },
+   {
+    "date": "20261218",
+    "corp": "SK",
+    "code": "034730",
+    "market": "Y",
+    "report": "자기주식처분결과보고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000317"
+   },
+   {
+    "date": "20261218",
+    "corp": "도화엔지니어링",
+    "code": "002150",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800650"
+   },
+   {
+    "date": "20261218",
+    "corp": "프리티",
+    "code": "006490",
+    "market": "Y",
+    "report": "[기재정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000282"
+   },
+   {
+    "date": "20261218",
+    "corp": "제이에스링크",
+    "code": "127120",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(전환사채매수선택권행사자지정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000295"
+   },
+   {
+    "date": "20261218",
+    "corp": "코오롱글로벌",
+    "code": "003070",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800602"
+   },
+   {
+    "date": "20261218",
+    "corp": "KCC건설",
+    "code": "021320",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900548"
+   },
+   {
+    "date": "20261218",
+    "corp": "인산가",
+    "code": "277410",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000243"
+   },
+   {
+    "date": "20261218",
+    "corp": "현대건설",
+    "code": "000720",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800520"
+   },
+   {
+    "date": "20261218",
+    "corp": "SCL사이언스",
+    "code": "246960",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(회사합병결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000238"
+   },
+   {
+    "date": "20261218",
+    "corp": "MSDI",
+    "code": "123010",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000237"
+   },
+   {
+    "date": "20261218",
+    "corp": "인산가",
+    "code": "277410",
+    "market": "K",
+    "report": "유상증자최종발행가액확정",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900535"
+   },
+   {
+    "date": "20261218",
+    "corp": "에너토크",
+    "code": "019990",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900484"
+   },
+   {
+    "date": "20261218",
+    "corp": "현대퓨처넷",
+    "code": "126560",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서(최대주주변경시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800529"
+   },
+   {
+    "date": "20261218",
+    "corp": "미원홀딩스",
+    "code": "107590",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800525"
+   },
+   {
+    "date": "20261218",
+    "corp": "한섬",
+    "code": "020000",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서(최대주주변경시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800519"
+   },
+   {
+    "date": "20261218",
+    "corp": "평화산업",
+    "code": "090080",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800509"
+   },
+   {
+    "date": "20261218",
+    "corp": "신테카바이오",
+    "code": "226330",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900450"
+   },
+   {
+    "date": "20261218",
+    "corp": "푸른로보틱스",
+    "code": "094940",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900459"
+   },
+   {
+    "date": "20261218",
+    "corp": "도화엔지니어링",
+    "code": "002150",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800487"
+   },
+   {
+    "date": "20261218",
+    "corp": "THE E&M",
+    "code": "089230",
+    "market": "K",
+    "report": "조회공시요구(현저한시황변동)에대한답변(미확정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900476"
+   },
+   {
+    "date": "20261218",
+    "corp": "HS화성",
+    "code": "002460",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800456"
+   },
+   {
+    "date": "20261218",
+    "corp": "남화토건",
+    "code": "091590",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900437"
+   },
+   {
+    "date": "20261218",
+    "corp": "안트로젠",
+    "code": "065660",
+    "market": "K",
+    "report": "[기재정정]투자판단관련주요경영사항(임상시험계획승인신청등결정)              (ANT301의 제1/2a상 임상시험계획승인)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900425"
+   },
+   {
+    "date": "20261218",
+    "corp": "비아트론",
+    "code": "141000",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900387"
+   },
+   {
+    "date": "20261218",
+    "corp": "MH머트리얼즈",
+    "code": "001080",
+    "market": "Y",
+    "report": "자기주식취득결과보고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000167"
+   },
+   {
+    "date": "20261218",
+    "corp": "계룡건설산업",
+    "code": "013580",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800393"
+   },
+   {
+    "date": "20261218",
+    "corp": "F&F 홀딩스",
+    "code": "007700",
+    "market": "Y",
+    "report": "투자판단관련주요경영사항(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800405"
+   },
+   {
+    "date": "20261218",
+    "corp": "F&F",
+    "code": "383220",
+    "market": "Y",
+    "report": "투자판단관련주요경영사항",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800388"
+   },
+   {
+    "date": "20261218",
+    "corp": "HL D&I",
+    "code": "014790",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800401"
+   },
+   {
+    "date": "20261218",
+    "corp": "메가스터디교육",
+    "code": "215200",
+    "market": "K",
+    "report": "주요사항보고서(자기주식취득신탁계약해지결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000139"
+   },
+   {
+    "date": "20261218",
+    "corp": "HD한국조선해양",
+    "code": "009540",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800383"
+   },
+   {
+    "date": "20261218",
+    "corp": "제이에스코퍼레이션",
+    "code": "194370",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800386"
+   },
+   {
+    "date": "20261218",
+    "corp": "HD현대중공업",
+    "code": "329180",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375"
+   },
+   {
+    "date": "20261218",
+    "corp": "산일전기",
+    "code": "062040",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800369"
+   },
+   {
+    "date": "20261218",
+    "corp": "현대지에프홀딩스",
+    "code": "005440",
+    "market": "Y",
+    "report": "회사합병결정(종속회사의주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800368"
+   },
+   {
+    "date": "20261218",
+    "corp": "현대지에프홀딩스",
+    "code": "005440",
+    "market": "Y",
+    "report": "주요사항보고서(회사합병결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000127"
+   },
+   {
+    "date": "20261218",
+    "corp": "대동",
+    "code": "000490",
+    "market": "Y",
+    "report": "[기재정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000124"
+   },
+   {
+    "date": "20261218",
+    "corp": "SIMPAC",
+    "code": "009160",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800326"
+   },
+   {
+    "date": "20261218",
+    "corp": "특수건설",
+    "code": "026150",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900321"
+   },
+   {
+    "date": "20261218",
+    "corp": "비츠로테크",
+    "code": "042370",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900302"
+   },
+   {
+    "date": "20261218",
+    "corp": "비츠로넥스텍",
+    "code": "488900",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900287"
+   },
+   {
+    "date": "20261218",
+    "corp": "에임드바이오",
+    "code": "0009K0",
+    "market": "K",
+    "report": "투자판단관련주요경영사항(임상시험계획승인신청등결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900265"
+   },
+   {
+    "date": "20261218",
+    "corp": "세보엠이씨",
+    "code": "011560",
+    "market": "K",
+    "report": "단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900259"
+   },
+   {
+    "date": "20261218",
+    "corp": "페니트리움바이오",
+    "code": "187660",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900280"
+   },
+   {
+    "date": "20261218",
+    "corp": "M83",
+    "code": "476080",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900266"
+   },
+   {
+    "date": "20261218",
+    "corp": "대우건설",
+    "code": "047040",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800254"
+   },
+   {
+    "date": "20261218",
+    "corp": "삼호개발",
+    "code": "010960",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결(자율공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800281"
+   },
+   {
+    "date": "20261218",
+    "corp": "디알젬",
+    "code": "263690",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900264"
+   },
+   {
+    "date": "20261218",
+    "corp": "바이브컴퍼니",
+    "code": "301300",
+    "market": "K",
+    "report": "[기재정정]주요사항보고서(유상증자결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000084"
+   },
+   {
+    "date": "20261218",
+    "corp": "동아제약",
+    "code": "000640",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800256"
+   },
+   {
+    "date": "20261218",
+    "corp": "동아제약",
+    "code": "000640",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800255"
+   },
+   {
+    "date": "20261218",
+    "corp": "에스티팜",
+    "code": "237690",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900189"
+   },
+   {
+    "date": "20261218",
+    "corp": "에스티팜",
+    "code": "237690",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900178"
+   },
+   {
+    "date": "20261218",
+    "corp": "HJ중공업",
+    "code": "097230",
+    "market": "Y",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212"
+   },
+   {
+    "date": "20261218",
+    "corp": "코닉오토메이션",
+    "code": "391710",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900211"
+   },
+   {
+    "date": "20261218",
+    "corp": "원",
+    "code": "205500",
+    "market": "K",
+    "report": "합병등종료보고서(주식의포괄적교환ㆍ이전)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000073"
+   },
+   {
+    "date": "20261218",
+    "corp": "현대모비스",
+    "code": "012330",
+    "market": "Y",
+    "report": "주요사항보고서(자기주식처분결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058"
+   },
+   {
+    "date": "20261218",
+    "corp": "위너스일렉",
+    "code": "479960",
+    "market": "K",
+    "report": "[기재정정]단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900192"
+   },
+   {
+    "date": "20261218",
+    "corp": "DL",
+    "code": "000210",
+    "market": "Y",
+    "report": "투자판단관련주요경영사항(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800163"
+   },
+   {
+    "date": "20261218",
+    "corp": "DL이앤씨",
+    "code": "375500",
+    "market": "Y",
+    "report": "투자판단관련주요경영사항",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800151"
+   },
+   {
+    "date": "20261218",
+    "corp": "한국주강",
+    "code": "025890",
+    "market": "Y",
+    "report": "영업실적등에대한전망(공정공시)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800146"
+   },
+   {
+    "date": "20261218",
+    "corp": "케이탑리츠",
+    "code": "145270",
+    "market": "Y",
+    "report": "최대주주등소유주식변동신고서",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800154"
+   },
+   {
+    "date": "20261218",
+    "corp": "삼성물산",
+    "code": "028260",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800130"
+   },
+   {
+    "date": "20261218",
+    "corp": "SNT홀딩스",
+    "code": "036530",
+    "market": "Y",
+    "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800098"
+   },
+   {
+    "date": "20261218",
+    "corp": "현대모비스",
+    "code": "012330",
+    "market": "Y",
+    "report": "[기재정정]주요사항보고서(회사분할결정)",
+    "watch": false,
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022"
+   }
+  ]
+ },
+ "prev_close_source": {
+  "file": "latest_evening.json",
+  "generated_at": "2026-12-18T16:20+09:00",
+  "trade_date": "20261218",
+  "note": "장전 수집이라 한투가 등락률을 0.00으로 줌 → indices·ranking·watch.quote는 직전 거래일 장마감(KRX 정규장) 수집값으로 교체됨. watch.daily의 직전일 종가는 장후 거래(NXT 등)가 반영돼 정규장 종가와 다를 수 있으니, 직전일 종가·등락률은 quote를 기준으로 쓸 것."
+ },
+ "errors": []
+}
